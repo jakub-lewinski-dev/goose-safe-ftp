@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["core", "server", "client"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+async-trait = "0.1"
+thiserror = "1"
+serde = { version = "1", features = ["derive"] }
