@@ -1,0 +1,1 @@
+C:\Users\mightygoose\Desktop\goose-safe-ftp\target\debug\examples\run.exe: C:\Users\mightygoose\Desktop\goose-safe-ftp\core\src\lib.rs C:\Users\mightygoose\Desktop\goose-safe-ftp\core\src\local.rs C:\Users\mightygoose\Desktop\goose-safe-ftp\server\examples\run.rs C:\Users\mightygoose\Desktop\goose-safe-ftp\server\src\lib.rs

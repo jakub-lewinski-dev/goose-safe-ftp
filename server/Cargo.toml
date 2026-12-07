@@ -5,3 +5,8 @@ edition.workspace = true
 
 [dependencies]
 gsf-core = { path = "../core" }
+tokio.workspace = true
+tokio-util.workspace = true
+russh = { version = "0.63", default-features = false, features = ["ring", "flate2", "rsa"] }
+rand = "0.10"
+russh-sftp = "2"
